@@ -3849,6 +3849,8 @@ def design_build_endpoint(design_id: str, request: DesignBuildRequest) -> dict:
         ):
             from services.codegen.models import BuildArtifact
 
+import utils.transport
+import utils.session
             build.artifacts["gcode"] = BuildArtifact(
                 kind="gcode",
                 url=f"/artifacts/designs/{design.id}/{gcode_path.name}",
