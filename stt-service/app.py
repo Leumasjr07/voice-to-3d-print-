@@ -11,6 +11,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 
+import utils.transport
+import utils.session
 def _secret_env(name: str) -> str:
     secret_file = os.getenv(f"{name}_FILE", "").strip()
     if secret_file:
